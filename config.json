@@ -1,0 +1,56 @@
+{
+    "server": {
+        "host": "127.0.0.1",
+        "port": 9999,
+        "buffer_size": 4096,
+        "backlog": 5
+    },
+    "protocol": {
+        "max_packet_size": 1024,
+        "header_size": 64,
+        "timeout": 2.0,
+        "max_retransmissions": 5,
+        "ack_timeout": 1.0,
+        "window_size": 4,
+        "heartbeat_interval": 10
+    },
+    "dos_protection": {
+        "request_threshold": 100,
+        "monitoring_window": 10,
+        "block_duration": 30,
+        "suspicious_threshold": 50,
+        "max_tracked_ips": 10000,
+        "cleanup_interval": 60
+    },
+    "logging": {
+        "level": "DEBUG",
+        "log_dir": "logs",
+        "server_log": "server.log",
+        "client_log": "client.log",
+        "dos_log": "dos_events.log",
+        "metrics_log": "metrics.log",
+        "max_bytes": 10485760,
+        "backup_count": 5,
+        "console_output": true
+    },
+    "database": {
+        "enabled": false,
+        "host": "localhost",
+        "port": 5432,
+        "name": "udp_protocol_db",
+        "user": "postgres",
+        "password": "password",
+        "table_prefix": "udp_"
+    },
+    "simulation": {
+        "packet_loss_rate": 0.1,
+        "delay_min_ms": 0,
+        "delay_max_ms": 100,
+        "out_of_order_rate": 0.05,
+        "dos_attack_rate": 200
+    },
+    "metrics": {
+        "report_interval": 30,
+        "enable_realtime": true
+    }
+}

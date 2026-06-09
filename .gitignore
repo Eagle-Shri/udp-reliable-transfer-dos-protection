@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+logs/
+*.log
+*.json.bak
+venv/
+.env
+large_test_100kb.txt
